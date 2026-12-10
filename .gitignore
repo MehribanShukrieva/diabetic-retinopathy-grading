@@ -1,0 +1,32 @@
+# Datasets
+data/
+datasets/
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+# Secrets
+.env
+.env.*
+!.env.example
+# System
+.DS_Store
+# Large/generated experiment outputs
+experiments/
+results/**/predictions/
+results/**/confusion_matrices/
+# Raw predictions and confusion matrices
+*predictions.csv
+*confusion_matrix.csv
+*confusion.csv
+# Per-class reports
+*class_report.csv

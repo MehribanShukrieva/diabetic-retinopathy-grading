@@ -1,0 +1,17 @@
+{
+    "model": "EfficientNet-B0",
+    "dataset": "APTOS 2019",
+    "num_classes": 5,
+    "image_size": 224,
+    "batch_size": 16,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "loss": "Weighted CrossEntropyLoss",
+    "epochs": 10,
+    "device": "Apple MPS",
+    "best_epoch": 8,
+    "best_validation_qwk": 0.8895,
+    "checkpoint_verified": false,
+    "history_source": "Recovered from conversation logs"
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "accuracy": 0.5940366972477065,
+    "qwk": 0.46815480326040393,
+    "mae": 0.5986238532110092,
+    "macro_f1": 0.3208494470029932,
+    "macro_auc_ovr": 0.7513453679668516,
+    "ece": 0.31184686347842216,
+    "model": "EfficientNet-B0",
+    "dataset": "Messidor-2",
+    "n_images": 1744,
+    "inference_seconds": 8.782352250011172,
+    "milliseconds_per_image": 5.035752436933011
+  },
+  {
+    "accuracy": 0.39805825242718446,
+    "qwk": 0.5432646212847554,
+    "mae": 0.8349514563106796,
+    "macro_f1": 0.35236652236652233,
+    "macro_auc_ovr": 0.788772713323491,
+    "ece": 0.38911146272733377,
+    "model": "EfficientNet-B0",
+    "dataset": "IDRiD",
+    "n_images": 103,
+    "inference_seconds": 3.347968165995553,
+    "milliseconds_per_image": 32.5045453009277
+  },
+  {
+    "accuracy": 0.5371109337589784,
+    "qwk": 0.33152885406770105,
+    "mae": 0.9364192604416068,
+    "macro_f1": 0.26899814401583727,
+    "macro_auc_ovr": 0.755659834194391,
+    "ece": 0.41158865691499846,
+    "model": "EfficientNet-B0",
+    "dataset": "DDR",
+    "n_images": 3759,
+    "inference_seconds": 9.112398499972187,
+    "milliseconds_per_image": 2.424154961418512
+  },
+  {
+    "accuracy": 0.6009174311926605,
+    "qwk": 0.331059346968275,
+    "mae": 0.6376146788990825,
+    "macro_f1": 0.27652629164826037,
+    "macro_auc_ovr": 0.724112948480881,
+    "ece": 0.3598882218976634,
+    "model": "DeiT-S",
+    "dataset": "Messidor-2",
+    "n_images": 1744,
+    "inference_seconds": 11.655726875003893,
+    "milliseconds_per_image": 6.683329630162783
+  },
+  {
+    "accuracy": 0.3786407766990291,
+    "qwk": 0.43543082657311993,
+    "mae": 0.8932038834951457,
+    "macro_f1": 0.26258934464875056,
+    "macro_auc_ovr": 0.7189329066096085,
+    "ece": 0.40907086157104344,
+    "model": "DeiT-S",
+    "dataset": "IDRiD",
+    "n_images": 103,
+    "inference_seconds": 3.0357865830301307,
+    "milliseconds_per_image": 29.4736561459236
+  },
+  {
+    "accuracy": 0.5339185953711093,
+    "qwk": 0.24863693932742303,
+    "mae": 0.9611598829475925,
+    "macro_f1": 0.24806728726544042,
+    "macro_auc_ovr": 0.6600508865298833,
+    "ece": 0.42240116243573,
+    "model": "DeiT-S",
+    "dataset": "DDR",
+    "n_images": 3759,
+    "inference_seconds": 15.628773375006858,
+    "milliseconds_per_image": 4.157694433361761
+  }
+]
